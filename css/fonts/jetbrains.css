@@ -1,0 +1,7 @@
+/* Font preset: 100% offline local JetBrainsMono Nerd Font Mono */
+:root,
+html,
+body {
+  --vp-font-body: "JetBrainsMono Nerd Font Mono", "JetBrainsMono NF", monospace;
+  --vp-font-display: "JetBrainsMono Nerd Font Mono", "JetBrainsMono NF", monospace;
+}

@@ -1,0 +1,42 @@
+/* Palette Preset: Miku Red */
+:root,
+html,
+body {
+  --vp-scheme: dark;
+  color-scheme: only dark !important;
+  --vp-border-dark: #150e0e !important;
+  --vp-shadow-color: rgba(0, 0, 0, 0.55) !important;
+
+  --vp-bg-0: #0d0606 !important;
+  --vp-bg-1: #241b1b !important;
+  --vp-bg-2: #2f2526 !important;
+  --vp-bg-3: #3b3030 !important;
+  --vp-bg-4: #463b3b !important;
+
+  --vp-fg: #ffffff !important;
+  --vp-fg-muted: #f1d6d6 !important;
+  --vp-fg-subtle: #c5acad !important;
+
+  --vp-accent: #ffd1d3 !important;
+  --vp-accent-fg: #510516 !important;
+  --vp-accent-container: #db717a !important;
+  --vp-on-accent-container: #000000 !important;
+
+  --vp-accent-2: #6bc6a7 !important;
+  --vp-accent-2-fg: #002c17 !important;
+  --vp-accent-2-container: #3ea36c !important;
+  --vp-on-accent-2-container: #000000 !important;
+
+  --vp-tertiary: #8df1b3 !important;
+  --vp-on-tertiary: #002c17 !important;
+
+  --vp-border: #a28b8b !important;
+  --vp-border-strong: #c5acad !important;
+
+  --vp-error: #ffd2cc !important;
+  --vp-on-error: #540003 !important;
+  --vp-success: #6bc6a7 !important;
+  --vp-online: #6bc6a7 !important;
+  --vp-ingame: #8df1b3 !important;
+  --vp-offline: #c5acad !important;
+}

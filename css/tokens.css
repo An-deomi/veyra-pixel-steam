@@ -1,0 +1,123 @@
+/* Veyra Pixel — Modern indie-pixel & neo-cartoon tokens
+ * Default fallback palette is Dark & Blue; override via css/colors.css or Color Palette presets.
+ */
+:root,
+html,
+body {
+  /* Fallback palette (Dark & Blue) */
+  --vp-scheme: dark;
+  --vp-bg-0: #0b0e14;
+  --vp-bg-1: #111622;
+  --vp-bg-2: #182032;
+  --vp-bg-3: #212c44;
+  --vp-bg-4: #2b3957;
+
+  --vp-fg: #eaf2ff;
+  --vp-fg-muted: #b4c6e7;
+  --vp-fg-subtle: #7f95bd;
+
+  --vp-accent: #58a6ff;
+  --vp-accent-fg: #07192e;
+  --vp-accent-container: #1f4f8c;
+  --vp-on-accent-container: #dceeff;
+
+  --vp-accent-2: #4ee2c0;
+  --vp-accent-2-fg: #042b23;
+  --vp-accent-2-container: #124d40;
+  --vp-on-accent-2-container: #c7fff0;
+
+  --vp-tertiary: #79b8ff;
+  --vp-on-tertiary: #06213d;
+
+  --vp-border: #304266;
+  --vp-border-strong: #5c76a8;
+  --vp-border-dark: #06090f;
+  --vp-shadow-color: rgba(3, 6, 12, 0.58);
+
+  --vp-error: #ff8a9e;
+  --vp-on-error: #3c0814;
+  --vp-success: #4ee2c0;
+  --vp-online: #4ee2c0;
+  --vp-ingame: #79f2a8;
+  --vp-offline: #7f95bd;
+
+  /* Modern soft accent-tinted outlines & hover fills */
+  --vp-outline-subtle: color-mix(in srgb, var(--vp-accent) 26%, var(--vp-bg-3));
+  --vp-outline-strong: color-mix(in srgb, var(--vp-accent) 55%, var(--vp-bg-3));
+  --vp-surface-hover: color-mix(in srgb, var(--vp-accent) 16%, var(--vp-bg-2));
+  --vp-surface-active: color-mix(in srgb, var(--vp-accent) 26%, var(--vp-bg-2));
+  --vp-notch-sm: polygon(
+    0 2px,
+    2px 2px,
+    2px 0,
+    calc(100% - 2px) 0,
+    calc(100% - 2px) 2px,
+    100% 2px,
+    100% calc(100% - 2px),
+    calc(100% - 2px) calc(100% - 2px),
+    calc(100% - 2px) 100%,
+    2px 100%,
+    2px calc(100% - 2px),
+    0 calc(100% - 2px)
+  );
+
+  /* Pure vertical Neo-Cartoon/Pixel shadows */
+  --vp-border-w: 2px;
+  --vp-shadow-btn: 0px 3px 0px var(--vp-shadow-color);
+  --vp-shadow-btn-pressed: 0px 1px 0px var(--vp-shadow-color);
+  --vp-shadow-card: 0px 4px 0px var(--vp-shadow-color);
+  --vp-shadow-modal: 0px 6px 0px var(--vp-shadow-color);
+  --vp-shadow-tooltip: 0px 3px 0px var(--vp-shadow-color);
+
+  /* Typography */
+  --vp-font-body: "Pixelify Sans", "JetBrainsMono Nerd Font Mono", monospace;
+  --vp-font-display: "Silkscreen", "Pixelify Sans", "JetBrainsMono Nerd Font Mono", monospace;
+
+  /* Steam native CSS variable remapping */
+  --left-track-color: var(--vp-accent) !important;
+  --background-dark: var(--vp-bg-0) !important;
+  --color-greyneutral-1: var(--vp-bg-0) !important;
+  --color-greyneutral-2: var(--vp-bg-1) !important;
+  --color-greyneutral-3: color-mix(in srgb, var(--vp-bg-1), var(--vp-bg-2) 50%) !important;
+  --color-greyneutral-4: var(--vp-bg-2) !important;
+  --color-greyneutral-5: color-mix(in srgb, var(--vp-bg-2), var(--vp-bg-3) 50%) !important;
+  --color-greyneutral-6: var(--vp-bg-3) !important;
+  --color-greyneutral-7: var(--vp-bg-4) !important;
+  --color-greyneutral-8: color-mix(in srgb, var(--vp-bg-4), var(--vp-fg) 10%) !important;
+  --color-greyneutral-9: color-mix(in srgb, var(--vp-bg-4), var(--vp-fg) 18%) !important;
+  --color-greyneutral-10: var(--vp-fg-subtle) !important;
+  --color-greyneutral-11: var(--vp-fg-muted) !important;
+  --color-greyneutral-12: var(--vp-fg) !important;
+
+  --color-slate-1: var(--vp-bg-0) !important;
+  --color-slate-2: var(--vp-bg-1) !important;
+  --color-slate-3: var(--vp-bg-2) !important;
+  --color-slate-4: var(--vp-bg-3) !important;
+  --color-slate-5: var(--vp-bg-4) !important;
+  --color-slate-6: color-mix(in srgb, var(--vp-bg-4), var(--vp-fg) 8%) !important;
+  --color-slate-7: color-mix(in srgb, var(--vp-bg-4), var(--vp-fg) 14%) !important;
+  --color-slate-8: var(--vp-outline-subtle) !important;
+  --color-slate-9: var(--vp-fg-subtle) !important;
+  --color-slate-10: var(--vp-fg-muted) !important;
+  --color-slate-11: color-mix(in srgb, var(--vp-fg), var(--vp-fg-muted) 40%) !important;
+  --color-slate-12: var(--vp-fg) !important;
+
+  --color-blue-1: color-mix(in srgb, var(--vp-bg-0), var(--vp-accent) 12%) !important;
+  --color-blue-2: color-mix(in srgb, var(--vp-bg-1), var(--vp-accent) 18%) !important;
+  --color-blue-3: var(--vp-accent-container) !important;
+  --color-blue-4: color-mix(in srgb, var(--vp-accent-container), var(--vp-accent) 30%) !important;
+  --color-blue-5: color-mix(in srgb, var(--vp-accent-container), var(--vp-accent) 55%) !important;
+  --color-blue-6: color-mix(in srgb, var(--vp-accent-container), var(--vp-accent) 75%) !important;
+  --color-blue-7: color-mix(in srgb, var(--vp-accent), var(--vp-bg-0) 15%) !important;
+  --color-blue-8: var(--vp-accent) !important;
+  --color-blue-9: color-mix(in srgb, var(--vp-accent), var(--vp-fg) 14%) !important;
+  --color-blue-10: color-mix(in srgb, var(--vp-accent), var(--vp-fg) 26%) !important;
+  --color-blue-11: color-mix(in srgb, var(--vp-accent), var(--vp-fg) 40%) !important;
+  --color-blue-12: var(--vp-on-accent-container) !important;
+
+  --color-text-light-title: var(--vp-fg) !important;
+  --color-text-light-subtitle: color-mix(in srgb, var(--vp-fg), var(--vp-fg-muted) 25%) !important;
+  --color-text-light-body: var(--vp-fg-muted) !important;
+  --color-text-light-description: color-mix(in srgb, var(--vp-fg-muted), var(--vp-fg-subtle) 50%) !important;
+  --color-text-light-note: var(--vp-fg-subtle) !important;
+}

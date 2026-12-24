@@ -1,0 +1,136 @@
+{
+  "name": "Veyra Pixel",
+  "author": "An-deomi",
+  "description": "Modern indie-pixel & neo-cartoon RPG Steam theme with Dark & Blue defaults, built-in palettes, pixel fonts, and optional live Veyra/Matugen wallpaper sync.",
+  "version": "1.0.0",
+  "tags": ["Pixel", "Retro", "Dark", "Blue", "Dynamic", "Material 3"],
+  "github": {
+    "owner": "An-deomi",
+    "repo_name": "veyra-pixel-steam"
+  },
+  "header_image": "https://raw.githubusercontent.com/An-deomi/veyra-pixel-steam/main/assets/header.png",
+  "splash_image": "https://raw.githubusercontent.com/An-deomi/veyra-pixel-steam/main/assets/splash.png",
+  "Steam-WebKit": "webkit.css",
+  "UseDefaultPatches": true,
+  "Conditions": {
+    "Color Palette": {
+      "description": "Choose a built-in static palette. Keep Dark Blue (Default) when using Live Wallpaper Sync with Veyra, Matugen, or Pywal.",
+      "default": "Dark Blue (Default)",
+      "tab": "Style",
+      "values": {
+        "Dark Blue (Default)": {},
+        "Midnight Cyan": {
+          "TargetCss": {
+            "affects": [".*"],
+            "src": "css/palettes/midnight-cyan.css"
+          }
+        },
+        "Miku Red": {
+          "TargetCss": {
+            "affects": [".*"],
+            "src": "css/palettes/miku-red.css"
+          }
+        },
+        "Catppuccin Mocha": {
+          "TargetCss": {
+            "affects": [".*"],
+            "src": "css/palettes/catppuccin-mocha.css"
+          }
+        },
+        "Game Boy Pocket": {
+          "TargetCss": {
+            "affects": [".*"],
+            "src": "css/palettes/gameboy.css"
+          }
+        }
+      }
+    },
+    "Pixel Font": {
+      "description": "Choose the typography style for Steam UI. Online options use Google Fonts with local JetBrainsMono Nerd Font Mono fallback.",
+      "default": "Pixelify + Silkscreen",
+      "tab": "Typography",
+      "values": {
+        "Pixelify + Silkscreen": {
+          "TargetCss": {
+            "affects": [".*"],
+            "src": "css/fonts/pixelify.css"
+          }
+        },
+        "Full 8-Bit (Silkscreen)": {
+          "TargetCss": {
+            "affects": [".*"],
+            "src": "css/fonts/silkscreen.css"
+          }
+        },
+        "CRT Terminal (VT323)": {
+          "TargetCss": {
+            "affects": [".*"],
+            "src": "css/fonts/vt323.css"
+          }
+        },
+        "System Mono (Offline)": {
+          "TargetCss": {
+            "affects": [".*"],
+            "src": "css/fonts/jetbrains.css"
+          }
+        }
+      }
+    },
+    "Background Texture": {
+      "description": "Toggle the subtle 8px pixel dot-grid texture on Steam canvases.",
+      "default": "Pixel Grid",
+      "tab": "Style",
+      "values": {
+        "Pixel Grid": {
+          "TargetCss": {
+            "affects": [".*"],
+            "src": "css/effects/grid.css"
+          }
+        },
+        "Solid Flat": {}
+      }
+    },
+    "Hard Pixel Shadows": {
+      "description": "Toggle crisp vertical neo-cartoon shadows on buttons, cards, and modals.",
+      "default": "On",
+      "tab": "Style",
+      "values": {
+        "On": {},
+        "Off": {
+          "TargetCss": {
+            "affects": [".*"],
+            "src": "css/effects/no-shadows.css"
+          }
+        }
+      }
+    },
+    "CRT Scanlines": {
+      "description": "Overlay subtle retro horizontal scanlines across Steam windows (click-through).",
+      "default": "Off",
+      "tab": "Effects",
+      "values": {
+        "Off": {},
+        "Subtle": {
+          "TargetCss": {
+            "affects": [".*"],
+            "src": "css/effects/scanlines.css"
+          }
+        }
+      }
+    },
+    "Live Wallpaper Sync": {
+      "description": "Enable if you use Veyra, Matugen, or Pywal to overwrite css/colors.css on disk and want live updates without restarting Steam.",
+      "default": "Off",
+      "tab": "Style",
+      "values": {
+        "Off": {},
+        "On": {
+          "TargetJs": {
+            "affects": [".*"],
+            "src": "js/live-colors.js"
+          }
+        }
+      }
+    }
+  }
+}

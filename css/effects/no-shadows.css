@@ -1,0 +1,10 @@
+/* Effect: Disable hard-offset pixel shadows */
+:root,
+html,
+body {
+  --vp-shadow-btn: none;
+  --vp-shadow-btn-pressed: none;
+  --vp-shadow-card: none;
+  --vp-shadow-modal: none;
+  --vp-shadow-tooltip: none;
+}

@@ -1,0 +1,42 @@
+/* Palette Preset: Game Boy Pocket */
+:root,
+html,
+body {
+  --vp-scheme: dark;
+  color-scheme: only dark !important;
+  --vp-border-dark: #070d07 !important;
+  --vp-shadow-color: rgba(4, 10, 4, 0.65) !important;
+
+  --vp-bg-0: #0a110a !important;
+  --vp-bg-1: #101810 !important;
+  --vp-bg-2: #182618 !important;
+  --vp-bg-3: #223522 !important;
+  --vp-bg-4: #2d472d !important;
+
+  --vp-fg: #d9f2b4 !important;
+  --vp-fg-muted: #b3cf84 !important;
+  --vp-fg-subtle: #789452 !important;
+
+  --vp-accent: #9bbc0f !important;
+  --vp-accent-fg: #0f1c07 !important;
+  --vp-accent-container: #306230 !important;
+  --vp-on-accent-container: #d9f2b4 !important;
+
+  --vp-accent-2: #8bac0f !important;
+  --vp-accent-2-fg: #0f1c07 !important;
+  --vp-accent-2-container: #264d26 !important;
+  --vp-on-accent-2-container: #d9f2b4 !important;
+
+  --vp-tertiary: #c4e86b !important;
+  --vp-on-tertiary: #0f1c07 !important;
+
+  --vp-border: #304c2c !important;
+  --vp-border-strong: #587f3c !important;
+
+  --vp-error: #e6a87c !important;
+  --vp-on-error: #2b1305 !important;
+  --vp-success: #9bbc0f !important;
+  --vp-online: #9bbc0f !important;
+  --vp-ingame: #c4e86b !important;
+  --vp-offline: #687f49 !important;
+}

@@ -1,0 +1,227 @@
+/* Veyra Pixel — Top bar, navigation tabs, ghost window controls & bottom bar */
+
+/* Root client surface */
+._1ENHEsrSLcTRtPQFl1F-wL,
+._2YwTwqFtU04JgwfzXSAcSV {
+  background-color: var(--vp-bg-1) !important;
+  color: var(--vp-fg) !important;
+}
+
+/* Top bar & sub-navbar — sleek flat indie divider, zero Win98 bevel */
+._3Z7VQ1IMk4E3HsHvrkLNgo,
+.RGNMWtyj73_-WdhflrmuY ._2CmrnGY-Amtd83ScJkFvx2 {
+  background: var(--vp-bg-2) !important;
+  color: var(--vp-fg) !important;
+  border-bottom: 2px solid var(--vp-outline-subtle) !important;
+  box-shadow: none !important;
+}
+
+/* Bottom bar */
+._3vCzSrrXZzZjVJFZNg9SGu {
+  background: var(--vp-bg-2) !important;
+  color: var(--vp-fg) !important;
+  border-top: 2px solid var(--vp-outline-subtle) !important;
+  box-shadow: none !important;
+}
+
+/* Main top menu items (Steam, View, Friends, Games, Help) */
+._2UyOBeiSdBayaFdRa39N2O {
+  color: var(--vp-fg-muted) !important;
+  font-family: var(--vp-font-display) !important;
+  font-size: 10px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.04em !important;
+  padding: 2px 6px !important;
+}
+._2UyOBeiSdBayaFdRa39N2O:hover:not(._2hcblpUHuN5CYOoq6eU2y0) {
+  color: var(--vp-accent) !important;
+  background: var(--vp-surface-hover) !important;
+  clip-path: var(--vp-notch-sm);
+}
+
+/* Supernav tabs (STORE, LIBRARY, COMMUNITY, PROFILE) */
+._7AlhCx3XGzBeIrQaCneUD ._19axKcqYRuaJ8vdYKYmtTQ {
+  font-family: var(--vp-font-display) !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.06em !important;
+  text-shadow: none !important;
+  color: var(--vp-fg-muted) !important;
+}
+._7AlhCx3XGzBeIrQaCneUD:hover:not(._2cO0HdvLEGAdhosLekWsmo) ._19axKcqYRuaJ8vdYKYmtTQ {
+  color: var(--vp-fg) !important;
+}
+._7AlhCx3XGzBeIrQaCneUD._1gqEjB5QsKT_NftD1dEsdZ:not(._2cO0HdvLEGAdhosLekWsmo) ._19axKcqYRuaJ8vdYKYmtTQ {
+  color: var(--vp-accent) !important;
+  text-shadow: none !important;
+}
+/* Exact Steam active tab underline selector (replaces Steam blue underline) */
+._7AlhCx3XGzBeIrQaCneUD._1gqEjB5QsKT_NftD1dEsdZ:not(._2cO0HdvLEGAdhosLekWsmo) ._19axKcqYRuaJ8vdYKYmtTQ::after,
+._7AlhCx3XGzBeIrQaCneUD._1gqEjB5QsKT_NftD1dEsdZ::after {
+  background: var(--vp-accent) !important;
+  background-color: var(--vp-accent) !important;
+  height: 3px !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Back/forward arrows */
+._25lBLzuVeYAUG279up4xP8 {
+  color: var(--vp-fg) !important;
+}
+._25lBLzuVeYAUG279up4xP8._1LYTHQzcI1u6tcxbbcc5V3:hover {
+  color: var(--vp-accent) !important;
+}
+._25lBLzuVeYAUG279up4xP8._2cO0HdvLEGAdhosLekWsmo {
+  color: var(--vp-fg-subtle) !important;
+}
+
+/* URL / address bar */
+._1bGewp3tfzqAF6fVTFFUOz .UkR3sY319PuaUNuUWks2K {
+  background: var(--vp-bg-0) !important;
+  color: var(--vp-fg-muted) !important;
+  border: 2px solid var(--vp-outline-subtle) !important;
+  box-shadow: none !important;
+  font-family: var(--vp-font-body) !important;
+}
+._1bGewp3tfzqAF6fVTFFUOz .UkR3sY319PuaUNuUWks2K ._3KaB94Jl4r0hFkthDPJy09:hover {
+  background: var(--vp-surface-hover) !important;
+  color: var(--vp-accent) !important;
+}
+
+/* Window control buttons (-, □, ×) & Big Picture — flat ghost buttons, zero overlap */
+.title-area .title-bar-actions {
+  gap: 2px !important;
+}
+.DesktopUI .title-area-icon,
+.title-area-icon,
+._3LKQ3S_yqrebeNLF6aeiog {
+  box-sizing: border-box !important;
+  background: transparent !important;
+  color: var(--vp-fg-muted) !important;
+  border: none !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+.title-area-icon .SVGIcon_Minimize line,
+.title-area-icon .SVGIcon_Maximize rect,
+.title-area-icon .SVGIcon_Maximize line,
+.title-area-icon .SVGIcon_Restore rect,
+.title-area-icon .SVGIcon_Restore polyline,
+.title-area-icon .SVGIcon_X_Line line {
+  stroke: var(--vp-fg-muted) !important;
+}
+.DesktopUI .title-area-icon:hover,
+.title-area-icon:hover,
+._3LKQ3S_yqrebeNLF6aeiog:hover {
+  background: var(--vp-surface-hover) !important;
+  color: var(--vp-fg) !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+.title-area-icon:hover .SVGIcon_Button rect,
+.title-area-icon:hover .SVGIcon_Button line,
+.title-area-icon:hover .SVGIcon_Button polyline {
+  stroke: var(--vp-fg) !important;
+}
+.DesktopUI .title-area-icon.closeButton:hover,
+.friendsui-container .title-area-icon.closeButton:hover {
+  background: color-mix(in srgb, var(--vp-error) 28%, var(--vp-bg-3)) !important;
+  color: var(--vp-error) !important;
+}
+.DesktopUI .title-area-icon.closeButton:hover .SVGIcon_X_Line line,
+.friendsui-container .title-area-icon.closeButton:hover .SVGIcon_X_Line line {
+  stroke: var(--vp-error) !important;
+}
+.DesktopUI .title-area-icon:active,
+.title-area-icon:active,
+._3LKQ3S_yqrebeNLF6aeiog:active {
+  background: var(--vp-surface-active) !important;
+}
+
+/* News megaphone, Notifications bell, Family, Music & Account pill — soft notched indie chips */
+._5wILZhsLODVwGfcJ0hKmJ,
+.RtSv39ZoBOySnb8XQ5hJf._9YK5IY219Pm_F53DAxyYp:not(._1QQWjaXmb1eTHZpeIhQA_5),
+.RtSv39ZoBOySnb8XQ5hJf._3qhGkQ5qLVNQQ-J2-uPoHt:not(._1QQWjaXmb1eTHZpeIhQA_5),
+._13vrqU6oOqmmxrsZSW5O39,
+.Utdt7JrpIm5JlpQmqyj1v,
+._3yD46y5pd3zOGR7CzKs0mC {
+  box-sizing: border-box !important;
+  background: color-mix(in srgb, var(--vp-accent) 10%, var(--vp-bg-3)) !important;
+  color: var(--vp-fg-muted) !important;
+  border: 1px solid var(--vp-outline-subtle) !important;
+  box-shadow: none !important;
+  clip-path: var(--vp-notch-sm);
+}
+._5wILZhsLODVwGfcJ0hKmJ ._34bQcTHo5QKzuujoEyU1tm,
+.RtSv39ZoBOySnb8XQ5hJf ._34bQcTHo5QKzuujoEyU1tm,
+._13vrqU6oOqmmxrsZSW5O39 ._34bQcTHo5QKzuujoEyU1tm,
+.Utdt7JrpIm5JlpQmqyj1v ._34bQcTHo5QKzuujoEyU1tm {
+  color: var(--vp-fg-muted) !important;
+  fill: var(--vp-fg-muted) !important;
+}
+._5wILZhsLODVwGfcJ0hKmJ:hover,
+.RtSv39ZoBOySnb8XQ5hJf._9YK5IY219Pm_F53DAxyYp:not(._1QQWjaXmb1eTHZpeIhQA_5):hover,
+.RtSv39ZoBOySnb8XQ5hJf._3qhGkQ5qLVNQQ-J2-uPoHt:not(._1QQWjaXmb1eTHZpeIhQA_5):hover,
+._13vrqU6oOqmmxrsZSW5O39:hover,
+.Utdt7JrpIm5JlpQmqyj1v:hover,
+._3yD46y5pd3zOGR7CzKs0mC:hover {
+  background: var(--vp-surface-hover) !important;
+  border-color: var(--vp-accent) !important;
+  color: var(--vp-fg) !important;
+}
+._5wILZhsLODVwGfcJ0hKmJ:hover ._34bQcTHo5QKzuujoEyU1tm,
+.RtSv39ZoBOySnb8XQ5hJf:hover ._34bQcTHo5QKzuujoEyU1tm,
+._13vrqU6oOqmmxrsZSW5O39:hover ._34bQcTHo5QKzuujoEyU1tm,
+.Utdt7JrpIm5JlpQmqyj1v:hover ._34bQcTHo5QKzuujoEyU1tm {
+  color: var(--vp-fg) !important;
+  fill: var(--vp-fg) !important;
+}
+
+/* Active / unread topbar indicators */
+.RtSv39ZoBOySnb8XQ5hJf._3L1c8C0o_xXzPy26aoLBFd,
+._5wILZhsLODVwGfcJ0hKmJ._1oEwirQksXfZ-3RWWslbAR,
+._13vrqU6oOqmmxrsZSW5O39._2lStU4uLIW5pByb98vQdpO,
+.Utdt7JrpIm5JlpQmqyj1v._1nKxf9MhTV5zdB5iUjAgYb {
+  background: var(--vp-accent) !important;
+  border-color: var(--vp-accent) !important;
+  color: var(--vp-accent-fg) !important;
+}
+.RtSv39ZoBOySnb8XQ5hJf._3L1c8C0o_xXzPy26aoLBFd ._34bQcTHo5QKzuujoEyU1tm,
+._5wILZhsLODVwGfcJ0hKmJ._1oEwirQksXfZ-3RWWslbAR ._34bQcTHo5QKzuujoEyU1tm,
+._13vrqU6oOqmmxrsZSW5O39._2lStU4uLIW5pByb98vQdpO ._34bQcTHo5QKzuujoEyU1tm,
+.Utdt7JrpIm5JlpQmqyj1v._1nKxf9MhTV5zdB5iUjAgYb ._34bQcTHo5QKzuujoEyU1tm {
+  color: var(--vp-accent-fg) !important;
+  fill: var(--vp-accent-fg) !important;
+}
+
+/* Account pill text — kill Steam blue online username color */
+._3yD46y5pd3zOGR7CzKs0mC.online,
+._3yD46y5pd3zOGR7CzKs0mC .online,
+._3yD46y5pd3zOGR7CzKs0mC ._11phBiBefcVQdzrnrezkKa,
+._3yD46y5pd3zOGR7CzKs0mC .persona.online,
+._3yD46y5pd3zOGR7CzKs0mC ._1n7Wloe5jZ6fSuvV18NNWI {
+  color: var(--vp-accent) !important;
+}
+._3yD46y5pd3zOGR7CzKs0mC ._2jphjrSifC6orDT4g_7Wd {
+  color: var(--vp-fg-muted) !important;
+}
+._3yD46y5pd3zOGR7CzKs0mC .playerAvatar.online img,
+._3yD46y5pd3zOGR7CzKs0mC ._1yS2-S2t-9pS5o7s0z4M5T {
+  border-color: var(--vp-accent-2) !important;
+}
+
+/* Bottom bar padding & download mini icon */
+._2foCkpRXhqq0UGVE50BWqj,
+._1TdaAqMFadi0UTqilrkelR {
+  padding: 5px !important;
+}
+._2EQ7ghgqIdjKv9jsQC0Zq9 {
+  padding: 0 5px !important;
+}
+._2VtAqT03BpBsVdmxwptn9D ._1KrJ3sFAqPBN9mfpaNTU5F {
+  box-shadow: none !important;
+  border: 2px solid var(--vp-outline-subtle) !important;
+}
+._2VtAqT03BpBsVdmxwptn9D ._21vPQjHoo0uwud5lfCD_x- {
+  background: transparent !important;
+}

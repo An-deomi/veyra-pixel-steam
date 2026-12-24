@@ -1,0 +1,42 @@
+/* Palette Preset: Catppuccin Mocha */
+:root,
+html,
+body {
+  --vp-scheme: dark;
+  color-scheme: only dark !important;
+  --vp-border-dark: #11111b !important;
+  --vp-shadow-color: rgba(17, 17, 27, 0.62) !important;
+
+  --vp-bg-0: #11111b !important;
+  --vp-bg-1: #1e1e2e !important;
+  --vp-bg-2: #181825 !important;
+  --vp-bg-3: #313244 !important;
+  --vp-bg-4: #45475a !important;
+
+  --vp-fg: #cdd6f4 !important;
+  --vp-fg-muted: #bac2de !important;
+  --vp-fg-subtle: #9399b2 !important;
+
+  --vp-accent: #b4befe !important;
+  --vp-accent-fg: #11111b !important;
+  --vp-accent-container: #45475a !important;
+  --vp-on-accent-container: #cdd6f4 !important;
+
+  --vp-accent-2: #94e2d5 !important;
+  --vp-accent-2-fg: #11111b !important;
+  --vp-accent-2-container: #313244 !important;
+  --vp-on-accent-2-container: #94e2d5 !important;
+
+  --vp-tertiary: #cba6f7 !important;
+  --vp-on-tertiary: #11111b !important;
+
+  --vp-border: #45475a !important;
+  --vp-border-strong: #6c7086 !important;
+
+  --vp-error: #f38ba8 !important;
+  --vp-on-error: #11111b !important;
+  --vp-success: #a6e3a1 !important;
+  --vp-online: #94e2d5 !important;
+  --vp-ingame: #a6e3a1 !important;
+  --vp-offline: #6c7086 !important;
+}

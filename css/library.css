@@ -1,0 +1,238 @@
+/* Veyra Pixel — Library sidebar, game list, indie-pixel PLAY button, cards & downloads */
+
+/* Left sidebar canvas */
+._3x1HklzyDs4TEjACrRO2tB,
+._1ENHEsrSLcTRtPQFl1F-wL._1DvwQt0JN-Ogp_4tVZdkzX {
+  background-color: var(--vp-bg-2) !important;
+}
+
+/* Sidebar resize divider */
+._276E6ijBpjMA2_iTxNhhjc {
+  background: var(--vp-outline-subtle) !important;
+  opacity: 1 !important;
+  width: 2px !important;
+}
+
+/* Home & Collections button bar */
+._3pSPluBgf0NeR1kkCLWMhR {
+  background: var(--vp-bg-3) !important;
+  color: var(--vp-fg) !important;
+  border: var(--vp-border-w) solid var(--vp-outline-subtle) !important;
+  box-shadow: var(--vp-shadow-btn) !important;
+  font-family: var(--vp-font-display) !important;
+  text-transform: uppercase !important;
+}
+._3pSPluBgf0NeR1kkCLWMhR:hover {
+  background: var(--vp-surface-hover) !important;
+  border-color: var(--vp-accent) !important;
+}
+._3pSPluBgf0NeR1kkCLWMhR.eNLOx4LVceeMwRvTVWh3 {
+  background: var(--vp-accent) !important;
+  color: var(--vp-accent-fg) !important;
+  border-color: var(--vp-accent) !important;
+}
+._3O48LaKWcabKx07xdrt1TH {
+  color: var(--vp-fg) !important;
+}
+.eNLOx4LVceeMwRvTVWh3 ._3O48LaKWcabKx07xdrt1TH {
+  color: var(--vp-accent-fg) !important;
+}
+.nC-pL16iUnIRcaj1UVnwq ._2tyaVs9BpqcW068aaOrO56 {
+  background: var(--vp-fg) !important;
+}
+._3pSPluBgf0NeR1kkCLWMhR.eNLOx4LVceeMwRvTVWh3 ._2tyaVs9BpqcW068aaOrO56 {
+  background: var(--vp-accent-fg) !important;
+}
+
+/* Sidebar filter icon buttons */
+._1ZS_xta5HMXzR8JgxDH6n7 ._1PgAonvorr0o_NMxNKiDFU ._3mzKdQXht__YHo6PX1LmB6 {
+  border: 2px solid transparent !important;
+}
+._1ZS_xta5HMXzR8JgxDH6n7 ._1PgAonvorr0o_NMxNKiDFU ._3mzKdQXht__YHo6PX1LmB6:hover {
+  background: var(--vp-surface-hover) !important;
+  border-color: var(--vp-accent) !important;
+}
+._1ZS_xta5HMXzR8JgxDH6n7 ._1PgAonvorr0o_NMxNKiDFU ._3mzKdQXht__YHo6PX1LmB6._1QFFkxM5hw-43miIiylbwq {
+  background: var(--vp-accent) !important;
+  border-color: var(--vp-accent) !important;
+  clip-path: var(--vp-notch-sm);
+}
+._1ZS_xta5HMXzR8JgxDH6n7 ._1PgAonvorr0o_NMxNKiDFU ._3mzKdQXht__YHo6PX1LmB6 svg {
+  fill: var(--vp-accent) !important;
+}
+._1ZS_xta5HMXzR8JgxDH6n7 ._1PgAonvorr0o_NMxNKiDFU ._3mzKdQXht__YHo6PX1LmB6._1QFFkxM5hw-43miIiylbwq svg {
+  fill: var(--vp-accent-fg) !important;
+}
+
+/* Sidebar game rows: crisp accent left bar */
+._2-O4ZG0KrnSrzISHBKctFQ:hover,
+.gameListRow:hover {
+  background: var(--vp-surface-hover) !important;
+  box-shadow: inset 3px 0 0 var(--vp-accent) !important;
+}
+._2-O4ZG0KrnSrzISHBKctFQ._3x1HklzyDs4TEjACrRO2tB,
+._1-5fA1hG5pM3m0x2uA9u8K,
+.gameListRow.selected {
+  background: var(--vp-surface-active) !important;
+  color: var(--vp-fg) !important;
+  box-shadow: inset 3px 0 0 var(--vp-accent) !important;
+}
+
+/* Signature modern indie-pixel PLAY (mint) / INSTALL (pink) / STOP (coral) button */
+.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Play,
+.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Launch,
+.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.PlayMusic,
+.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Stream,
+.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Connect,
+._3ydigb6zZAjJ0JCDgHwSYA {
+  background: var(--vp-accent-2) !important;
+  color: var(--vp-accent-2-fg) !important;
+  border: var(--vp-border-w) solid color-mix(in srgb, var(--vp-accent-2) 65%, var(--vp-bg-0)) !important;
+  box-shadow: var(--vp-shadow-card) !important;
+  font-family: var(--vp-font-display) !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.08em !important;
+  transition: transform 70ms ease-out, filter 80ms linear !important;
+}
+.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Install,
+.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Download,
+.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Update,
+.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.PreLoad,
+.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Resume,
+.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Pause,
+.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.BorrowApp,
+.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.PurchaseApp {
+  background: var(--vp-accent) !important;
+  color: var(--vp-accent-fg) !important;
+  border: var(--vp-border-w) solid color-mix(in srgb, var(--vp-accent) 65%, var(--vp-bg-0)) !important;
+  box-shadow: var(--vp-shadow-card) !important;
+  font-family: var(--vp-font-display) !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.08em !important;
+}
+.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Stop,
+.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Cancel {
+  background: var(--vp-error) !important;
+  color: var(--vp-on-error) !important;
+  border: var(--vp-border-w) solid color-mix(in srgb, var(--vp-error) 65%, var(--vp-bg-0)) !important;
+  box-shadow: var(--vp-shadow-card) !important;
+  font-family: var(--vp-font-display) !important;
+  text-transform: uppercase !important;
+}
+._3ydigb6zZAjJ0JCDgHwSYA:hover,
+.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl:hover {
+  filter: brightness(1.07);
+}
+._3ydigb6zZAjJ0JCDgHwSYA:active,
+.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl:active {
+  transform: translateY(2px) !important;
+  box-shadow: var(--vp-shadow-btn-pressed) !important;
+}
+/* Split dropdown portion of PLAY/UPDATE button */
+._2AzIX5kl9k6JnxLfR5H4kX._2q-gZ3XJzlvSGHSF-GvSmi {
+  background: color-mix(in srgb, var(--vp-accent), var(--vp-bg-0) 14%) !important;
+  color: var(--vp-accent-fg) !important;
+  border: var(--vp-border-w) solid color-mix(in srgb, var(--vp-accent) 65%, var(--vp-bg-0)) !important;
+  border-left: none !important;
+  box-shadow: var(--vp-shadow-card) !important;
+}
+
+/* Main library body & game details panels */
+._1fuML-ekRbTEzgzC597yGP {
+  background-color: var(--vp-bg-1) !important;
+  color: var(--vp-fg) !important;
+}
+
+/* Game detail cards, activity cards, framerate box */
+._7EGqd8bdiXJBd2fj5Hh8r,
+.v66w8s0IBeRURM9hD5nAw,
+._2jPMy2QZr8bWi6yrk5ZzHA ._37mmOlZM_8n5yJAG5CHiW7,
+._2KFeE_s51aT07ohdMu_ZH1,
+._21Uc0N6TIRIw4LIZzQnsdE {
+  background: var(--vp-bg-2) !important;
+  color: var(--vp-fg) !important;
+  border: var(--vp-border-w) solid var(--vp-outline-subtle) !important;
+  box-shadow: var(--vp-shadow-card) !important;
+}
+._7EGqd8bdiXJBd2fj5Hh8r:hover {
+  border-color: var(--vp-accent) !important;
+}
+
+/* Steam Deck compatibility chip */
+.IIJeieZ-ZPRfIULY7uSDG {
+  background: var(--vp-accent-2-container) !important;
+  color: var(--vp-on-accent-2-container) !important;
+  border: var(--vp-border-w) solid var(--vp-accent-2) !important;
+  box-shadow: var(--vp-shadow-btn) !important;
+}
+.IIJeieZ-ZPRfIULY7uSDG .PnNktyJLdtwSqvb3qGU12 ._2LAaxz6RtHXrJJj9NzCNL4,
+.IIJeieZ-ZPRfIULY7uSDG .PnNktyJLdtwSqvb3qGU12 .xBqU_GerRwzHIs8N9ratU,
+.IIJeieZ-ZPRfIULY7uSDG .PnNktyJLdtwSqvb3qGU12 ._1Gr-Q9sFTdr7XhK5-j_qux {
+  color: var(--vp-on-accent-2-container) !important;
+}
+
+/* Root game action chips (Store page, Community Hub, Support, etc.) */
+.DY4_wSF8h9T5o46hO5I9V ._1b6LYWVijW-9E4YV0keDWZ,
+._1bIMOmWaxKrMdVMWU21ku {
+  background: var(--vp-bg-3) !important;
+  color: var(--vp-fg-muted) !important;
+  border: 1px solid var(--vp-outline-subtle) !important;
+  box-shadow: none !important;
+  clip-path: var(--vp-notch-sm);
+  font-family: var(--vp-font-display) !important;
+  font-size: 10px !important;
+  text-transform: uppercase !important;
+}
+.DY4_wSF8h9T5o46hO5I9V ._1b6LYWVijW-9E4YV0keDWZ:hover,
+._1bIMOmWaxKrMdVMWU21ku:hover {
+  background: var(--vp-surface-hover) !important;
+  border-color: var(--vp-accent) !important;
+  color: var(--vp-accent) !important;
+}
+
+/* Shelf / capsule hover frame */
+._2Nq6ov7A1hGcHXVOXNt_OE img {
+  border: 2px solid var(--vp-outline-subtle) !important;
+}
+._2Nq6ov7A1hGcHXVOXNt_OE:hover img {
+  border-color: var(--vp-accent) !important;
+  box-shadow: var(--vp-shadow-card) !important;
+}
+
+/* Game activity & metadata muted labels */
+._2jPMy2QZr8bWi6yrk5ZzHA,
+._2jPMy2QZr8bWi6yrk5ZzHA ._1uS70KI6ZbUE94jUB27ioB ._3GkV1NVDKuXYTLyRt2Uirz,
+._2ZcNQxY8YknnhNa4ZvIoU4 ._1vYL2q-91QLy-FBzntE7E5 {
+  color: var(--vp-fg-subtle) !important;
+}
+._2ZcNQxY8YknnhNa4ZvIoU4 ._-9icu8LqT7inRSJISgnkh ._2j8Xh4pPOOgF4MF6FVUI28 {
+  color: var(--vp-fg-muted) !important;
+}
+._2ZcNQxY8YknnhNa4ZvIoU4 ._-9icu8LqT7inRSJISgnkh ._2j8Xh4pPOOgF4MF6FVUI28:hover {
+  color: var(--vp-accent) !important;
+}
+
+/* Downloads page */
+.qq2xItSXjpCsNrcxyPJtO {
+  padding: 0 24px !important;
+}
+.DesktopUI .Oo5JPcEk_erKEYAzYp2nY,
+._1VNuYHM6BPBOJspC6zPf5r,
+._3mZ2rKd2RECK4q4ufmsDYX.pHDI1ddoKXceD5KL7W-4z,
+._3Mbhnlk1Go2j8yCdjthzc7.IbePLaw-vSvhG1GTenYFg._2KB3yVOsiRCK9qK6mwKl9c {
+  background: var(--vp-bg-2) !important;
+  border: var(--vp-border-w) solid var(--vp-outline-subtle) !important;
+  box-shadow: var(--vp-shadow-card) !important;
+}
+.OINnOU8K5HzPe2nzczpZi div[role="listitem"] ._21P7c4MWmsU2QSZeL-uyZo {
+  margin-bottom: 6px !important;
+}
+._1VNuYHM6BPBOJspC6zPf5r:hover {
+  border-color: var(--vp-accent) !important;
+}
+._3mZ2rKd2RECK4q4ufmsDYX ._3WauYi7bNDSGIogMLPVYES .edQzwM57P-T5K3eDGkyvZ {
+  background: transparent !important;
+}
+._1BxZDLT8KveuJzn-1q4NTP ._2-AUyaXfJHWP85tZVENytR svg {
+  mask-image: linear-gradient(to right, var(--vp-bg-1) 92%, transparent 100%) !important;
+}

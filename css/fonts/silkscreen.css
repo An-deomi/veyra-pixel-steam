@@ -1,0 +1,14 @@
+/* Font preset: Full 8-Bit Silkscreen everywhere */
+@import url("https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap");
+
+:root,
+html,
+body {
+  --vp-font-body: "Silkscreen", "JetBrainsMono Nerd Font Mono", "JetBrainsMono NF", monospace;
+  --vp-font-display: "Silkscreen", "JetBrainsMono Nerd Font Mono", monospace;
+}
+
+body {
+  font-size: 12px;
+  letter-spacing: 0.01em;
+}

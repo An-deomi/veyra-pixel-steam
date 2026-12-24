@@ -1,0 +1,140 @@
+/* Veyra Pixel — WebKit pages (Store, Community, Profile, Workshop, Market, Account) */
+
+body.v6,
+html body.profile_edit_page,
+html body.account,
+html body.account_preferences,
+body.ynjIKwxhHiw-,
+body .jnQtMvSIi5I-,
+body .i0jZqaPzWXM- {
+  background-color: var(--vp-bg-1) !important;
+  color: var(--vp-fg-muted) !important;
+  font-family: var(--vp-font-body) !important;
+}
+
+/* Store & Community headers */
+div#global_header,
+#store_header,
+.store_nav_bg,
+body .VsQBaHlz-3M-,
+body .FSFHMPmlpAk- {
+  background: var(--vp-bg-2) !important;
+  color: var(--vp-fg) !important;
+  border-bottom: 2px solid var(--vp-outline-subtle) !important;
+  box-shadow: none !important;
+}
+
+.supernav_container .menuitem,
+.store_nav .tab {
+  font-family: var(--vp-font-display) !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.04em !important;
+}
+
+/* Content cards & panels */
+.home_ctn h2,
+.apphub_AppName,
+body.profile_edit_page .DialogHeader,
+body.profile_edit_page .profile_customization_header,
+body .ProfilePrivacyHeader {
+  font-family: var(--vp-font-display) !important;
+  text-transform: uppercase !important;
+  color: var(--vp-fg) !important;
+  letter-spacing: 0.04em !important;
+}
+
+.store_capsule,
+.carousel_container .store_main_capsule,
+.sale_capsule,
+.tab_item,
+.profile_customization,
+.showcase_content_bg,
+.market_listing_row,
+.workshopItemPreviewHolder {
+  border: var(--vp-border-w) solid var(--vp-outline-subtle) !important;
+  box-shadow: var(--vp-shadow-card) !important;
+}
+
+.store_capsule:hover,
+.tab_item:hover,
+.market_listing_row:hover {
+  border-color: var(--vp-accent) !important;
+}
+
+/* WebKit buttons — flat matte + vertical Neo-Cartoon shadow */
+.btn_green_steamui,
+.btn_blue_steamui,
+.btnv6_blue_hoverfade,
+.btnv6_green_white_innerfade,
+a.btn_medium,
+a.btn_small {
+  background: var(--vp-accent) !important;
+  color: var(--vp-accent-fg) !important;
+  border: var(--vp-border-w) solid color-mix(in srgb, var(--vp-accent) 65%, var(--vp-bg-0)) !important;
+  box-shadow: var(--vp-shadow-btn) !important;
+  font-family: var(--vp-font-display) !important;
+  text-transform: uppercase !important;
+  transition: transform 70ms ease-out, filter 80ms linear !important;
+}
+.btn_green_steamui > span,
+.btn_blue_steamui > span,
+.btnv6_blue_hoverfade > span,
+.btnv6_green_white_innerfade > span {
+  background: transparent !important;
+  color: var(--vp-accent-fg) !important;
+  text-shadow: none !important;
+}
+.btn_green_steamui {
+  background: var(--vp-accent-2) !important;
+  border-color: color-mix(in srgb, var(--vp-accent-2) 65%, var(--vp-bg-0)) !important;
+  color: var(--vp-accent-2-fg) !important;
+}
+.btn_green_steamui > span {
+  color: var(--vp-accent-2-fg) !important;
+}
+.btn_green_steamui:hover,
+.btn_blue_steamui:hover,
+.btnv6_blue_hoverfade:hover,
+.btnv6_green_white_innerfade:hover {
+  filter: brightness(1.07);
+}
+.btn_green_steamui:active,
+.btn_blue_steamui:active,
+.btnv6_blue_hoverfade:active {
+  transform: translateY(2px) !important;
+  box-shadow: var(--vp-shadow-btn-pressed) !important;
+}
+
+/* Profile page header */
+.profile_header_bg {
+  background: var(--vp-bg-2) !important;
+  border-bottom: 2px solid var(--vp-outline-subtle) !important;
+}
+.profile_header_badge,
+.profile_item_links .profile_count_link {
+  border: 1px solid var(--vp-outline-subtle) !important;
+  background: var(--vp-bg-3) !important;
+  clip-path: var(--vp-notch-sm);
+  box-shadow: none !important;
+}
+.profile_avatar_frame {
+  display: none !important;
+}
+.playerAvatar.profile_header_size {
+  border: 3px solid var(--vp-accent) !important;
+  box-shadow: var(--vp-shadow-card) !important;
+}
+
+/* Links & selects */
+body select.gray_bevel {
+  background: var(--vp-bg-3) !important;
+  color: var(--vp-fg) !important;
+  border: var(--vp-border-w) solid var(--vp-outline-subtle) !important;
+}
+body select.gray_bevel option:not(:disabled) {
+  color: var(--vp-fg) !important;
+  background: var(--vp-bg-2) !important;
+}
+body select.gray_bevel option:disabled {
+  color: var(--vp-fg-subtle) !important;
+}

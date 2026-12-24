@@ -1,0 +1,165 @@
+/* Veyra Pixel — Global base, 0px corners, sleek pixel scrollbars, selection & tooltips */
+:root,
+html,
+body {
+  color-scheme: var(--vp-scheme, dark);
+  background-color: var(--vp-bg-1);
+  color: var(--vp-fg);
+  font-family: var(--vp-font-body) !important;
+}
+
+button,
+input,
+select,
+textarea,
+.DialogButton,
+.DialogHeader,
+.SettingsDialogSubHeader,
+.DialogLabel,
+.DialogBody,
+.DialogDropDown,
+.ModalPosition_Content {
+  font-family: var(--vp-font-body);
+}
+
+/* Crisp 0px pixel corners on interactive, card, dialog & chrome elements
+ * (Scoped intentionally to avoid mutating invisible flex/canvas wrappers) */
+button,
+input,
+select,
+textarea,
+.DialogButton,
+.DialogDropDown,
+.DialogInput,
+._DialogInputContainer,
+.DialogCheckbox,
+.DialogCheckbox_Container,
+.DialogToggle_Field,
+.CFTLX2wIKOK3hNV-fS7_V,
+._2kwFFHckg8jvnwJfg9-la8,
+.ModalPosition_Content,
+.ContextMenuPopupBody,
+._30wJO3MC4x-I1OWpy1TAeE,
+._1ZpBQtDqcKBbfIIv01Vs1R > div,
+._2oAiZidGyUxL-hfupFDQ2m,
+.contextMenuItem,
+._2FxbHJzYoH024ko7zqcJOf,
+._3XGRklQrZMakU2xaYB0cLD,
+._2iiN7AYnLFTRFRiuipiYJz,
+._2E5LHvnVEF3dSVV3wrDflm,
+._36iQ4zr5AiMWVmmiHee0mN,
+.W_hPU2JmhTx3oUqDN9ADo,
+.community_tooltip,
+.title-area-icon,
+._13vrqU6oOqmmxrsZSW5O39,
+._3LKQ3S_yqrebeNLF6aeiog,
+.Utdt7JrpIm5JlpQmqyj1v,
+._5wILZhsLODVwGfcJ0hKmJ,
+._3yD46y5pd3zOGR7CzKs0mC,
+._1bGewp3tfzqAF6fVTFFUOz .UkR3sY319PuaUNuUWks2K,
+._3KaB94Jl4r0hFkthDPJy09,
+._3pSPluBgf0NeR1kkCLWMhR,
+._2PF_m-I5yte3WnQhpcz8RC,
+._3mzKdQXht__YHo6PX1LmB6,
+._3ydigb6zZAjJ0JCDgHwSYA,
+._2AzIX5kl9k6JnxLfR5H4kX,
+.Z5iAXBkRFGnwpXsO8ANTl,
+._7EGqd8bdiXJBd2fj5Hh8r,
+.v66w8s0IBeRURM9hD5nAw,
+.IIJeieZ-ZPRfIULY7uSDG,
+._1VNuYHM6BPBOJspC6zPf5r,
+._3mZ2rKd2RECK4q4ufmsDYX,
+.Oo5JPcEk_erKEYAzYp2nY,
+.OINnOU8K5HzPe2nzczpZi,
+._1-vlriAtKYDViAEunue4VO,
+.millenniumPluginField,
+.MillenniumThemes_ThemeItem,
+.MillenniumItem_Version span,
+.MillenniumPlugins_Metrics span,
+.btn_green_steamui,
+.btn_blue_steamui,
+.btnv6_blue_hoverfade,
+.btn_medium,
+.btn_small,
+.gray_bevel,
+.playerAvatar,
+.playerAvatar img,
+.game_icon,
+.gameCapsule,
+._2Nq6ov7A1hGcHXVOXNt_OE img {
+  border-radius: 0 !important;
+}
+
+/* Crisp pixelated scaling on small icons, badges, status dots & avatars ONLY */
+.playerAvatar img,
+.friend_block_avatar img,
+.game_icon,
+.game_icon img,
+.avatarHolder img,
+._1KrJ3sFAqPBN9mfpaNTU5F img,
+.achievement_icon img,
+.badge_icon {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Pixel text selection */
+::selection {
+  background-color: var(--vp-accent) !important;
+  color: var(--vp-accent-fg) !important;
+  text-shadow: none !important;
+}
+
+/* Sleek flat 8px pixel scrollbars (no Win98 3D borders) */
+::-webkit-scrollbar {
+  width: 8px !important;
+  height: 8px !important;
+}
+::-webkit-scrollbar-track {
+  background: var(--vp-bg-0) !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--vp-outline-subtle) !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--vp-accent) !important;
+}
+::-webkit-scrollbar-corner {
+  background: var(--vp-bg-0) !important;
+}
+
+/* Modern indie-pixel tooltips */
+._2FxbHJzYoH024ko7zqcJOf,
+._3XGRklQrZMakU2xaYB0cLD,
+._2iiN7AYnLFTRFRiuipiYJz,
+._2E5LHvnVEF3dSVV3wrDflm,
+._36iQ4zr5AiMWVmmiHee0mN,
+.W_hPU2JmhTx3oUqDN9ADo,
+.community_tooltip,
+body ._2FxbHJzYoH024ko7zqcJOf {
+  background: var(--vp-bg-2) !important;
+  color: var(--vp-fg) !important;
+  border: var(--vp-border-w) solid var(--vp-outline-strong) !important;
+  box-shadow: var(--vp-shadow-tooltip) !important;
+  font-family: var(--vp-font-body) !important;
+}
+._3XGRklQrZMakU2xaYB0cLD ._1LhVfNukndDa_XWzq0vdg1,
+._36iQ4zr5AiMWVmmiHee0mN ._1EGMuGj8BnVwY9FY_hre1R,
+._1nfHId6YijfUuNqxiZEG0d ._1aM9-xSqNVmFacRhZ6KQLI {
+  color: var(--vp-fg) !important;
+}
+._3XGRklQrZMakU2xaYB0cLD .i4LuYcvtfPgYKx3qqvKUq,
+.Rgy-7t7i1Yv97qhWQae7K {
+  color: var(--vp-fg-muted) !important;
+}
+
+/* Focus outline in pixel accent */
+:focus-visible {
+  outline: 2px solid var(--vp-accent) !important;
+  outline-offset: 1px !important;
+}

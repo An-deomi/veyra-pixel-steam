@@ -1,0 +1,73 @@
+/* Veyra Pixel — Default Dark & Blue Palette */
+:root,
+html,
+body {
+  --vp-scheme: dark;
+  color-scheme: only dark !important;
+  --vp-border-dark: #06090f !important;
+  --vp-shadow-color: rgba(3, 6, 12, 0.58) !important;
+
+  --vp-bg-0: #0b0e14 !important;
+  --vp-bg-1: #111622 !important;
+  --vp-bg-2: #182032 !important;
+  --vp-bg-3: #212c44 !important;
+  --vp-bg-4: #2b3957 !important;
+
+  --vp-fg: #eaf2ff !important;
+  --vp-fg-muted: #b4c6e7 !important;
+  --vp-fg-subtle: #7f95bd !important;
+
+  --vp-accent: #58a6ff !important;
+  --vp-accent-fg: #07192e !important;
+  --vp-accent-container: #1f4f8c !important;
+  --vp-on-accent-container: #dceeff !important;
+
+  --vp-accent-2: #4ee2c0 !important;
+  --vp-accent-2-fg: #042b23 !important;
+  --vp-accent-2-container: #124d40 !important;
+  --vp-on-accent-2-container: #c7fff0 !important;
+
+  --vp-tertiary: #79b8ff !important;
+  --vp-on-tertiary: #06213d !important;
+
+  --vp-border: #304266 !important;
+  --vp-border-strong: #5c76a8 !important;
+
+  --vp-error: #ff8a9e !important;
+  --vp-on-error: #3c0814 !important;
+  --vp-success: #4ee2c0 !important;
+  --vp-online: #4ee2c0 !important;
+  --vp-ingame: #79f2a8 !important;
+  --vp-offline: #7f95bd !important;
+
+  /* Material 3 aliases */
+  --md-sys-color-background: rgb(17, 22, 34) !important;
+  --md-sys-color-on-background: rgb(234, 242, 255) !important;
+  --md-sys-color-surface: rgb(17, 22, 34) !important;
+  --md-sys-color-surface-dim: rgb(11, 14, 20) !important;
+  --md-sys-color-surface-bright: rgb(43, 57, 87) !important;
+  --md-sys-color-surface-container-lowest: rgb(11, 14, 20) !important;
+  --md-sys-color-surface-container-low: rgb(20, 26, 40) !important;
+  --md-sys-color-surface-container: rgb(24, 32, 50) !important;
+  --md-sys-color-surface-container-high: rgb(33, 44, 68) !important;
+  --md-sys-color-surface-container-highest: rgb(43, 57, 87) !important;
+  --md-sys-color-on-surface: rgb(234, 242, 255) !important;
+  --md-sys-color-on-surface-variant: rgb(180, 198, 231) !important;
+  --md-sys-color-outline: rgb(127, 149, 189) !important;
+  --md-sys-color-outline-variant: rgb(48, 66, 102) !important;
+  --md-sys-color-primary: rgb(88, 166, 255) !important;
+  --md-sys-color-on-primary: rgb(7, 25, 46) !important;
+  --md-sys-color-primary-container: rgb(31, 79, 140) !important;
+  --md-sys-color-on-primary-container: rgb(220, 238, 255) !important;
+  --md-sys-color-secondary: rgb(78, 226, 192) !important;
+  --md-sys-color-on-secondary: rgb(4, 43, 35) !important;
+  --md-sys-color-secondary-container: rgb(18, 77, 64) !important;
+  --md-sys-color-on-secondary-container: rgb(199, 255, 240) !important;
+  --md-sys-color-tertiary: rgb(121, 184, 255) !important;
+  --md-sys-color-on-tertiary: rgb(6, 33, 61) !important;
+  --md-sys-color-error: rgb(255, 138, 158) !important;
+  --md-sys-color-on-error: rgb(60, 8, 20) !important;
+  --md-sys-color-inverse-surface: rgb(234, 242, 255) !important;
+  --md-sys-color-inverse-on-surface: rgb(17, 22, 34) !important;
+  --md-sys-color-inverse-primary: rgb(31, 79, 140) !important;
+}

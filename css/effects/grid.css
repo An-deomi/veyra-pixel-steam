@@ -1,0 +1,37 @@
+/* Effect: Subtle 4px/8px pixel dot-grid texture on Steam canvases */
+html,
+body,
+._1ENHEsrSLcTRtPQFl1F-wL,
+._2YwTwqFtU04JgwfzXSAcSV,
+.CFTLX2wIKOK3hNV-fS7_V.DesktopUI,
+.DesktopUI .CFTLX2wIKOK3hNV-fS7_V,
+._1fuML-ekRbTEzgzC597yGP,
+body.v6,
+body.profile_edit_page,
+body.account,
+body.account_preferences {
+  background-image:
+    linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--vp-fg) 4%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--vp-fg) 4%, transparent) 1px,
+      transparent 1px
+    );
+  background-size: 8px 8px;
+}
+
+/* Crisp corner dot accent on sidebars and navigation rails */
+._3x1HklzyDs4TEjACrRO2tB,
+._2kwFFHckg8jvnwJfg9-la8,
+.MillenniumDesktopSidebar {
+  background-image:
+    radial-gradient(
+      color-mix(in srgb, var(--vp-accent) 9%, transparent) 1px,
+      transparent 1px
+    );
+  background-size: 8px 8px;
+}

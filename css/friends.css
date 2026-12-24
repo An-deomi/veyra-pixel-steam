@@ -1,0 +1,83 @@
+/* Veyra Pixel — Friends List, Chat Rooms & Status Indicators */
+
+.friendsListSectionTitle,
+.chatRoomListContainer,
+.FriendsListContent {
+  background: var(--vp-bg-2) !important;
+  color: var(--vp-fg) !important;
+}
+.friendsListSectionTitle {
+  border-top: 2px solid var(--vp-outline-subtle) !important;
+  border-bottom: 2px solid var(--vp-outline-subtle) !important;
+  font-family: var(--vp-font-display) !important;
+  font-size: 10px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+}
+.friendsListSectionTitle.chatSectionTitle:hover {
+  background: var(--vp-surface-hover) !important;
+}
+
+.friendsContainer .SteamPlayerGroupLines {
+  border-color: var(--vp-outline-subtle) !important;
+}
+.FriendsListContent .friendlistListContainer .friendGroup {
+  border-color: var(--vp-outline-subtle) !important;
+}
+
+.friendGroup .groupName {
+  color: var(--vp-fg-muted) !important;
+  font-family: var(--vp-font-display) !important;
+  font-size: 10px !important;
+  text-transform: uppercase !important;
+}
+.friendGroup .groupName:hover {
+  color: var(--vp-accent) !important;
+}
+
+/* Chat rooms */
+.ChatRoomListGroupItem:hover .ChatRoomListGroupItem_header {
+  background: var(--vp-surface-hover) !important;
+  box-shadow: inset 3px 0 0 var(--vp-accent) !important;
+}
+.ChatRoomListGroupItem .groupNameStatusContainer .chatRoomName {
+  color: var(--vp-fg) !important;
+}
+
+/* Pixel status colors */
+.offline .nOdcT-MoOaXGePXLyPe0H {
+  color: var(--vp-offline) !important;
+}
+.online .nOdcT-MoOaXGePXLyPe0H,
+.persona.online,
+a.persona.online,
+.friend_status_online {
+  color: var(--vp-online) !important;
+}
+.ingame .nOdcT-MoOaXGePXLyPe0H,
+.persona.in-game,
+a.persona.in-game,
+.miniprofile_gamesection .miniprofile_game_details .miniprofile_game_name {
+  color: var(--vp-ingame) !important;
+}
+.contextMenuGameName {
+  color: var(--vp-accent) !important;
+}
+.inviteButton.inviteButtonJoinVoice,
+.ChatMessageInvite .inviteButton {
+  background: var(--vp-accent-2) !important;
+  color: var(--vp-accent-2-fg) !important;
+  border: var(--vp-border-w) solid color-mix(in srgb, var(--vp-accent-2) 65%, var(--vp-bg-0)) !important;
+  box-shadow: var(--vp-shadow-btn) !important;
+  font-family: var(--vp-font-display) !important;
+  text-transform: uppercase !important;
+}
+
+.friendsListSectionTitle .SVGIcon_NewChatGroup {
+  color: var(--vp-fg-muted) !important;
+  fill: var(--vp-fg-muted) !important;
+}
+.friendsListSectionTitle .createChatRoomButton:hover .SVGIcon_NewChatGroup {
+  color: var(--vp-accent) !important;
+  fill: var(--vp-accent) !important;
+}

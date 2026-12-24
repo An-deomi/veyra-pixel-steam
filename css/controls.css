@@ -1,0 +1,179 @@
+/* Veyra Pixel — Modern flat indie-pixel buttons, inputs, dropdowns & HP/XP bars */
+
+/* Flat Neo-Cartoon pixel buttons (pure vertical shadow, zero Win98 bevel) */
+button.DialogButton,
+button.DialogButton.Primary,
+button.TEWmsM70ZLEOxLAjDMpcv.DialogButton,
+.O_nD7TklmaIZ80TPx3rjt button.DialogButton,
+button.cXzBZxhPBl7fZs9LODEnc.DialogButton,
+._1WKUOT3FdB9-48MMP0Tz9l,
+._3qDWQGB0rtwM3qpXTb11Q-,
+.LclHwcOfHFpwObYMD1HLa ._3H2GezG50hog8gSDj-qbx1 ._3EWVuoln1WAvpEaPNfpift,
+.O_nD7TklmaIZ80TPx3rjt.DialogButton._19KE2KdEXIYl3OB0p1Y59k {
+  background: var(--vp-bg-3) !important;
+  color: var(--vp-fg) !important;
+  border: var(--vp-border-w) solid var(--vp-outline-subtle) !important;
+  box-shadow: var(--vp-shadow-btn) !important;
+  font-family: var(--vp-font-display) !important;
+  font-size: 11px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.04em !important;
+  transition: transform 70ms ease-out, background-color 80ms linear, border-color 80ms linear !important;
+}
+
+button.DialogButton::before,
+button.TEWmsM70ZLEOxLAjDMpcv.DialogButton::after {
+  box-shadow: none !important;
+}
+
+button.DialogButton svg,
+button.TEWmsM70ZLEOxLAjDMpcv.DialogButton svg,
+._3qDWQGB0rtwM3qpXTb11Q- svg {
+  color: var(--vp-fg) !important;
+  fill: var(--vp-fg) !important;
+}
+
+/* Primary filled accent button */
+button.DialogButton.Primary,
+button.cXzBZxhPBl7fZs9LODEnc.DialogButton.Primary,
+.O_nD7TklmaIZ80TPx3rjt.DialogButton._19KE2KdEXIYl3OB0p1Y59k {
+  background: var(--vp-accent) !important;
+  color: var(--vp-accent-fg) !important;
+  border-color: color-mix(in srgb, var(--vp-accent) 70%, var(--vp-bg-0)) !important;
+}
+button.DialogButton.Primary svg {
+  color: var(--vp-accent-fg) !important;
+  fill: var(--vp-accent-fg) !important;
+}
+
+/* Hover state */
+button.DialogButton:enabled:hover,
+button.TEWmsM70ZLEOxLAjDMpcv.DialogButton:enabled:hover,
+._1WKUOT3FdB9-48MMP0Tz9l:hover,
+._3qDWQGB0rtwM3qpXTb11Q-:hover,
+button.cXzBZxhPBl7fZs9LODEnc.DialogButton:enabled:hover {
+  background: var(--vp-surface-hover) !important;
+  border-color: var(--vp-accent) !important;
+  color: var(--vp-accent) !important;
+}
+button.DialogButton.Primary:enabled:hover {
+  background: color-mix(in srgb, var(--vp-accent), var(--vp-fg) 14%) !important;
+  border-color: var(--vp-accent) !important;
+  color: var(--vp-accent-fg) !important;
+}
+
+/* Vertical push-down press (matches VeyraButton.qml) */
+button.DialogButton:enabled:active,
+button.DialogButton:enabled:active:hover,
+button.TEWmsM70ZLEOxLAjDMpcv.DialogButton:enabled:active,
+._1WKUOT3FdB9-48MMP0Tz9l:active,
+._3qDWQGB0rtwM3qpXTb11Q-:active {
+  transform: translateY(2px) !important;
+  box-shadow: var(--vp-shadow-btn-pressed) !important;
+}
+
+button.DialogButton.Disabled,
+button.DialogButton:disabled {
+  background: var(--vp-bg-2) !important;
+  color: var(--vp-fg-subtle) !important;
+  border-color: var(--vp-outline-subtle) !important;
+  box-shadow: none !important;
+  opacity: 0.6 !important;
+}
+button.DialogButton.Disabled svg,
+button.DialogButton:disabled svg {
+  color: var(--vp-fg-subtle) !important;
+  fill: var(--vp-fg-subtle) !important;
+}
+
+/* Dropdowns */
+body .DialogDropDown,
+._3few7361SOf4k_YuKCmM62 .DialogDropDown,
+.DesktopUI .MillenniumDesktopSidebar_Content .DialogDropDown._DialogInputContainer,
+._1ZS_xta5HMXzR8JgxDH6n7 ._2PF_m-I5yte3WnQhpcz8RC,
+body select.gray_bevel {
+  background: var(--vp-bg-3) !important;
+  color: var(--vp-fg) !important;
+  border: var(--vp-border-w) solid var(--vp-outline-subtle) !important;
+  box-shadow: var(--vp-shadow-btn) !important;
+}
+body .DialogDropDown:hover,
+._1ZS_xta5HMXzR8JgxDH6n7 ._2PF_m-I5yte3WnQhpcz8RC:hover {
+  border-color: var(--vp-accent) !important;
+  background: var(--vp-surface-hover) !important;
+}
+.DialogDropDown ._3g-QHB82IGz91Hsk1Hw4lh,
+.DialogDropDown ._3g-QHB82IGz91Hsk1Hw4lh .TlSg5YiFT0KKv6hj9YlKm {
+  color: var(--vp-fg) !important;
+}
+
+/* Text inputs & search fields — clean matte inset, zero 3D bevel */
+.DialogInput,
+.DialogInput_Wrapper input,
+input[type="text"],
+input[type="search"],
+input[type="password"],
+textarea {
+  background: var(--vp-bg-0) !important;
+  color: var(--vp-fg) !important;
+  border: var(--vp-border-w) solid var(--vp-outline-subtle) !important;
+  box-shadow: none !important;
+}
+.DialogInput:focus,
+input[type="text"]:focus,
+input[type="search"]:focus,
+input[type="password"]:focus,
+textarea:focus {
+  border-color: var(--vp-accent) !important;
+  outline: none !important;
+}
+
+/* Checkboxes */
+.DialogCheckbox {
+  background: var(--vp-bg-0) !important;
+  border: var(--vp-border-w) solid var(--vp-outline-strong) !important;
+  box-shadow: none !important;
+}
+.DialogCheckbox.Active {
+  background: var(--vp-accent) !important;
+  border-color: var(--vp-accent) !important;
+  color: var(--vp-accent-fg) !important;
+  clip-path: var(--vp-notch-sm);
+}
+
+/* Toggle switches */
+._2e4v95U2pP_dP9qP5rX0wP,
+.DialogToggle_Field ._282gH0gX-H4x0F0w6s6r8g {
+  border-radius: 0 !important;
+}
+
+/* 16-bit segmented HP / XP progress bars */
+progress,
+._1-4aC4-cG3z9k3rU2U6W7O,
+._2SNqCkeOL0u8yOzul4tJuI,
+.achievementProgressBar {
+  border-radius: 0 !important;
+  border: var(--vp-border-w) solid var(--vp-outline-subtle) !important;
+  background: var(--vp-bg-0) !important;
+  overflow: hidden !important;
+}
+progress::-webkit-progress-bar {
+  background: var(--vp-bg-0) !important;
+}
+progress::-webkit-progress-value,
+.achievementProgressBar > div {
+  background: repeating-linear-gradient(
+    90deg,
+    var(--vp-accent) 0px,
+    var(--vp-accent) 8px,
+    color-mix(in srgb, var(--vp-accent) 68%, var(--vp-bg-0)) 8px,
+    color-mix(in srgb, var(--vp-accent) 68%, var(--vp-bg-0)) 10px
+  ) !important;
+}
+
+/* Active toggle track in mint secondary accent */
+._2hegSJLw7cDEDv9fKZj8xS ._2SNqCkeOL0u8yOzul4tJuI,
+._2hegSJLw7cDEDv9fKZj8xS ._2SNqCkeOL0u8yOzul4tJuI:hover {
+  background: var(--vp-accent-2) !important;
+  box-shadow: inset 0 0 0 4px var(--vp-bg-0) !important;
+}

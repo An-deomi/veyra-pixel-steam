@@ -1,0 +1,42 @@
+/* Palette Preset: Midnight Cyan */
+:root,
+html,
+body {
+  --vp-scheme: dark;
+  color-scheme: only dark !important;
+  --vp-border-dark: #050a0d !important;
+  --vp-shadow-color: rgba(2, 8, 12, 0.6) !important;
+
+  --vp-bg-0: #071014 !important;
+  --vp-bg-1: #0c171d !important;
+  --vp-bg-2: #122129 !important;
+  --vp-bg-3: #1a2d38 !important;
+  --vp-bg-4: #223b49 !important;
+
+  --vp-fg: #e8faff !important;
+  --vp-fg-muted: #a6cad6 !important;
+  --vp-fg-subtle: #6e95a3 !important;
+
+  --vp-accent: #38e8ff !important;
+  --vp-accent-fg: #032128 !important;
+  --vp-accent-container: #0c4d5a !important;
+  --vp-on-accent-container: #cff9ff !important;
+
+  --vp-accent-2: #8a9bff !important;
+  --vp-accent-2-fg: #0e1338 !important;
+  --vp-accent-2-container: #2a336e !important;
+  --vp-on-accent-2-container: #dfe4ff !important;
+
+  --vp-tertiary: #65ffd8 !important;
+  --vp-on-tertiary: #022a20 !important;
+
+  --vp-border: #284754 !important;
+  --vp-border-strong: #4d7e91 !important;
+
+  --vp-error: #ff8b9c !important;
+  --vp-on-error: #3b0812 !important;
+  --vp-success: #65ffd8 !important;
+  --vp-online: #38e8ff !important;
+  --vp-ingame: #65ffd8 !important;
+  --vp-offline: #6e95a3 !important;
+}

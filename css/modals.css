@@ -1,0 +1,161 @@
+/* Veyra Pixel — Modals, Steam Settings, Context Menus & Millennium UI */
+
+/* Settings / Game Properties / Dialog Modal Frame */
+.CFTLX2wIKOK3hNV-fS7_V.DesktopUI,
+.DesktopUI .CFTLX2wIKOK3hNV-fS7_V {
+  background: var(--vp-bg-1) !important;
+  color: var(--vp-fg) !important;
+  border: var(--vp-border-w) solid var(--vp-outline-subtle) !important;
+  box-shadow: var(--vp-shadow-modal) !important;
+}
+
+/* Modal left drawer */
+html.ModalDialogPopup.client_chat_frame body,
+._2kwFFHckg8jvnwJfg9-la8 {
+  background: var(--vp-bg-2) !important;
+  border-right: 2px solid var(--vp-outline-subtle) !important;
+}
+
+/* Modal headings */
+.DialogHeader,
+.DesktopUI .CFTLX2wIKOK3hNV-fS7_V .DialogHeader,
+._2rjVTGz8aLvqOdz5v2gq5C,
+._1PBuyc38k9xkUt4KB_lXh-,
+._33Q-MOeBz52WPV0tuTqKy._33Q-MOeBz52WPV0tuTqKy {
+  font-family: var(--vp-font-display) !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  color: var(--vp-accent) !important;
+}
+.SettingsDialogSubHeader,
+.ModalPosition_Content,
+.DesktopUI ._2rK4YqGvSzXLj1bPZL8xMJ,
+.DesktopUI ._1_JaK7j-59AgDKQOOOJVBA,
+.DesktopUI .NtxG7ioEuQKxrtXEy57H5 {
+  color: var(--vp-fg) !important;
+}
+.DialogBodyText {
+  color: var(--vp-fg-muted) !important;
+}
+.DialogBody a {
+  color: var(--vp-accent-2) !important;
+  text-decoration: underline !important;
+}
+.DialogBody a:hover {
+  color: var(--vp-accent) !important;
+}
+
+/* Modal sidebar navigation items */
+._1-vlriAtKYDViAEunue4VO {
+  color: var(--vp-fg-muted) !important;
+  border: 2px solid transparent !important;
+  font-family: var(--vp-font-display) !important;
+  font-size: 10px !important;
+  text-transform: uppercase !important;
+  margin: 2px 6px !important;
+}
+._1-vlriAtKYDViAEunue4VO ._1rD8X96FdnksZLvRRlEiCR {
+  color: var(--vp-fg-muted) !important;
+}
+._1-vlriAtKYDViAEunue4VO:hover:not(._2DpXjzK3WWsOtUWUrcuOG7) {
+  background: var(--vp-surface-hover) !important;
+  border-color: var(--vp-outline-subtle) !important;
+  color: var(--vp-fg) !important;
+}
+._1-vlriAtKYDViAEunue4VO._2DpXjzK3WWsOtUWUrcuOG7 {
+  background: var(--vp-accent) !important;
+  color: var(--vp-accent-fg) !important;
+  border: 2px solid var(--vp-accent) !important;
+  box-shadow: var(--vp-shadow-btn) !important;
+}
+._1-vlriAtKYDViAEunue4VO._2DpXjzK3WWsOtUWUrcuOG7 ._1rD8X96FdnksZLvRRlEiCR {
+  color: var(--vp-accent-fg) !important;
+}
+
+/* Notifications modal surface */
+.HVw3CRf81mlOgayKXNIIB._1t0fVZO9Sw-h1mjl2ROlMO {
+  background: var(--vp-bg-1) !important;
+  border: var(--vp-border-w) solid var(--vp-outline-subtle) !important;
+}
+
+/* Context menus */
+html.client_chat_frame body.ContextMenuPopupBody,
+html.web_chat_frame body.ContextMenuPopupBody {
+  background: transparent !important;
+}
+._30wJO3MC4x-I1OWpy1TAeE._DialogInputContainer,
+.DesktopUI ._2Sj4-UDM-dHSxtxwQ_Pwwz._2Sj4-UDM-dHSxtxwQ_Pwwz ._DialogInputContainer,
+.DesktopUI ._1ZpBQtDqcKBbfIIv01Vs1R > div,
+body select.gray_bevel option {
+  background: var(--vp-bg-2) !important;
+  color: var(--vp-fg) !important;
+  border: var(--vp-border-w) solid var(--vp-outline-subtle) !important;
+  box-shadow: var(--vp-shadow-card) !important;
+}
+body ._2oAiZidGyUxL-hfupFDQ2m,
+.contextMenuItem {
+  color: var(--vp-fg) !important;
+  font-family: var(--vp-font-body) !important;
+}
+body ._2oAiZidGyUxL-hfupFDQ2m:focus,
+body ._2oAiZidGyUxL-hfupFDQ2m:hover,
+._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:hover {
+  background: var(--vp-accent) !important;
+  color: var(--vp-accent-fg) !important;
+}
+.persona_menu_descriptor,
+.persona_menu_dnd_descriptor,
+._2oAiZidGyUxL-hfupFDQ2m .cbinvNOoQE045ZV5gCk_N {
+  color: var(--vp-fg-subtle) !important;
+}
+._2oAiZidGyUxL-hfupFDQ2m:hover .cbinvNOoQE045ZV5gCk_N {
+  color: var(--vp-accent-fg) !important;
+}
+
+/* Warning / Error text */
+.Warning,
+._2TZKvfpoXO3wkbwq7V_h0A._2attlRlKeWsdQsrTOCm2Ni {
+  color: var(--vp-error) !important;
+}
+
+/* Millennium Settings & Sidebar integration */
+.MillenniumSettings {
+  --MillenniumTextColor-Normal: var(--vp-fg) !important;
+  --MillenniumTextColor-Muted: var(--vp-fg-muted) !important;
+}
+.MillenniumDesktopSidebar {
+  background: var(--vp-bg-2) !important;
+  border-left: 2px solid var(--vp-outline-subtle) !important;
+  box-shadow: none !important;
+}
+.MillenniumDesktopSidebar_Content ._3gY0aBuNR8_NPTpXIYfkby h4,
+.MillenniumSettings .MillenniumPlaceholder_Header {
+  font-family: var(--vp-font-display) !important;
+  text-transform: uppercase !important;
+  color: var(--vp-accent) !important;
+}
+.MillenniumSettings .MillenniumPlaceholder_Icon,
+.MillenniumSettings .MillenniumPlaceholder_Text {
+  color: var(--vp-fg-muted) !important;
+}
+.millenniumPluginField,
+.MillenniumThemes_ThemeItem {
+  background: var(--vp-bg-2) !important;
+  border: var(--vp-border-w) solid var(--vp-outline-subtle) !important;
+  box-shadow: var(--vp-shadow-card) !important;
+  margin-bottom: 8px !important;
+}
+.MillenniumThemes_ThemeItem:hover,
+.millenniumPluginField:hover {
+  border-color: var(--vp-accent) !important;
+}
+.MillenniumItem_Version span,
+.MillenniumPlugins_Metrics span {
+  background: var(--vp-bg-0) !important;
+  color: var(--vp-accent-2) !important;
+  border: 1px solid var(--vp-outline-subtle) !important;
+  clip-path: var(--vp-notch-sm);
+  font-family: var(--vp-font-display) !important;
+  font-size: 9px !important;
+  padding: 2px 6px !important;
+}

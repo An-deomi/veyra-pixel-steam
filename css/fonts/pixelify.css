@@ -1,0 +1,9 @@
+/* Font preset: Pixelify Sans body + Silkscreen headers/buttons/badges */
+@import url("https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Silkscreen:wght@400;700&display=swap");
+
+:root,
+html,
+body {
+  --vp-font-body: "Pixelify Sans", "JetBrainsMono Nerd Font Mono", "JetBrainsMono NF", monospace;
+  --vp-font-display: "Silkscreen", "Pixelify Sans", "JetBrainsMono Nerd Font Mono", monospace;
+}

@@ -1,0 +1,14 @@
+/* Font preset: Retro CRT VT323 body + Silkscreen headers */
+@import url("https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&display=swap");
+
+:root,
+html,
+body {
+  --vp-font-body: "VT323", "JetBrainsMono Nerd Font Mono", "JetBrainsMono NF", monospace;
+  --vp-font-display: "Silkscreen", "VT323", "JetBrainsMono Nerd Font Mono", monospace;
+}
+
+body {
+  font-size: 17px;
+  line-height: 1.3;
+}
