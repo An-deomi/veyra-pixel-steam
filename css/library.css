@@ -171,17 +171,33 @@
   color: var(--vp-on-accent-2-container) !important;
 }
 
-/* Root game action chips (Store page, Community Hub, Support, etc.) */
+/* Root game action chips (Store page, Community Hub, Discussions, Guides, ...) */
 .DY4_wSF8h9T5o46hO5I9V ._1b6LYWVijW-9E4YV0keDWZ,
 ._1bIMOmWaxKrMdVMWU21ku {
   background: var(--vp-bg-3) !important;
-  color: var(--vp-fg-muted) !important;
+  color: var(--vp-fg) !important;
   border: 1px solid var(--vp-outline-subtle) !important;
   box-shadow: none !important;
   clip-path: var(--vp-notch-sm);
   font-family: var(--vp-font-display) !important;
-  font-size: 10px !important;
+  font-size: 11px !important;
+  letter-spacing: 0.04em !important;
   text-transform: uppercase !important;
+}
+/* Override Steam's 32% opacity (#ffffff52) inner chip label & overflow icon */
+.DY4_wSF8h9T5o46hO5I9V ._1b6LYWVijW-9E4YV0keDWZ ._2sNDjgK9EWiPLdNGkjun-w,
+.DY4_wSF8h9T5o46hO5I9V ._1b6LYWVijW-9E4YV0keDWZ span {
+  color: var(--vp-fg) !important;
+  opacity: 1 !important;
+}
+.DY4_wSF8h9T5o46hO5I9V ._1b6LYWVijW-9E4YV0keDWZ.MlIXKunKl2551UUqz4gtF ._2sNDjgK9EWiPLdNGkjun-w {
+  color: var(--vp-fg-subtle) !important;
+}
+._1bIMOmWaxKrMdVMWU21ku {
+  stroke: var(--vp-fg) !important;
+  fill: var(--vp-fg) !important;
+  justify-content: center !important;
+  padding-inline: 8px !important;
 }
 .DY4_wSF8h9T5o46hO5I9V ._1b6LYWVijW-9E4YV0keDWZ:hover,
 ._1bIMOmWaxKrMdVMWU21ku:hover {
@@ -189,14 +205,13 @@
   border-color: var(--vp-accent) !important;
   color: var(--vp-accent) !important;
 }
-
-/* Shelf / capsule hover frame */
-._2Nq6ov7A1hGcHXVOXNt_OE img {
-  border: 2px solid var(--vp-outline-subtle) !important;
+.DY4_wSF8h9T5o46hO5I9V ._1b6LYWVijW-9E4YV0keDWZ:hover ._2sNDjgK9EWiPLdNGkjun-w,
+.DY4_wSF8h9T5o46hO5I9V ._1b6LYWVijW-9E4YV0keDWZ:hover span {
+  color: var(--vp-accent) !important;
 }
-._2Nq6ov7A1hGcHXVOXNt_OE:hover img {
-  border-color: var(--vp-accent) !important;
-  box-shadow: var(--vp-shadow-card) !important;
+._1bIMOmWaxKrMdVMWU21ku:hover {
+  stroke: var(--vp-accent) !important;
+  fill: var(--vp-accent) !important;
 }
 
 /* Game activity & metadata muted labels */
