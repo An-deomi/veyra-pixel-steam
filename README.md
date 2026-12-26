@@ -63,11 +63,12 @@ If you want Steam to follow your desktop wallpaper/colorscheme automatically wit
 3. Point your rice generator at `css/colors.css` using one of the included templates:
 
 ### Veyra (Quickshell)
-Copy `templates/veyra-pixel-steam/` into `~/.local/share/veyra/templates/veyra-pixel-steam/`, then run:
-```bash
-python3 ~/.config/quickshell/Scripts/theme/template_engine.py set-enabled veyra-pixel-steam true
-python3 ~/.config/quickshell/Scripts/theme/template_engine.py apply
-```
+For [Veyra v2](https://github.com/An-deomi/veyra-dotfiles), install this template in one click from the official [**veyra-templates**](https://github.com/An-deomi/veyra-templates) catalog:
+
+1. Open **Veyra Settings (`SUPER + Z`) → Theme Studio → App Templates → Community Template Catalog**.
+2. Click **Browse Catalog**, install **Steam (Veyra Pixel)**, and toggle it **On**.
+
+*(Or via CLI: `python3 ~/.config/quickshell/Scripts/theme/template_catalog.py install veyra-pixel-steam`.)*
 
 ### Matugen
 Copy `templates/matugen/veyra-pixel-colors.css` to `~/.config/matugen/templates/veyra-pixel-colors.css` and add this to `~/.config/matugen/config.toml`:
